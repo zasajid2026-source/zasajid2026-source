@@ -1,0 +1,57 @@
+# 📚 ZAS Kids Books
+
+### Beautiful picture books & encyclopedias for curious kids — watch every book flip open before you buy!
+
+🛒 **Our store:** [zasajid0.gumroad.com](https://zasajid0.gumroad.com)
+▶️ **Our YouTube channel:** [@ZASKidsBooks](https://www.youtube.com/@ZASKidsBooks)
+
+---
+
+## 🎬 Watch Our Books Come Alive!
+
+*Tap any picture to watch the video on YouTube.*
+
+### 🌊 Encyclopedia of Amazing Ocean Life — 1000 ocean animals
+
+<a href="https://www.youtube.com/watch?v=p0lWNA901Ks"><img src="https://img.youtube.com/vi/p0lWNA901Ks/hqdefault.jpg" width="420" alt="Ocean Life flip-through video"></a>
+
+▶️ [Watch the full flip-through](https://www.youtube.com/watch?v=p0lWNA901Ks) · ⚡ [Watch the Short](https://youtube.com/shorts/bQVG0o-eWgo)
+📖 [Get the book](https://zasajid0.gumroad.com/l/bhbju) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/ocean-life-sample/)
+
+### 🇺🇸 Amazing Facts of American History — 1000 pictures & 1000 facts
+
+<a href="https://youtube.com/shorts/UNqTdg20PM8"><img src="https://img.youtube.com/vi/UNqTdg20PM8/hqdefault.jpg" width="420" alt="American History Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/UNqTdg20PM8)
+📖 [Get the book](https://zasajid0.gumroad.com/l/wdplr) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/american-history-sample/)
+
+### 🇬🇧 A Bird's-Eye View of Amazing British History — 1000 pictures & 1000 stories
+
+<a href="https://youtube.com/shorts/qK39e46mUK0"><img src="https://img.youtube.com/vi/qK39e46mUK0/hqdefault.jpg" width="420" alt="British History Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/qK39e46mUK0)
+📖 [Get the book](https://zasajid0.gumroad.com/l/odihuik) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/british-history-sample/)
+
+### 🏴‍☠️ A Historical Record of Pirates — 100 BIG pictures & 100 true stories
+
+<a href="https://youtube.com/shorts/TZ3kz13tZ9I"><img src="https://img.youtube.com/vi/TZ3kz13tZ9I/hqdefault.jpg" width="420" alt="Pirates Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/TZ3kz13tZ9I)
+📖 [Get the book](https://zasajid0.gumroad.com/l/pljjp) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/pirates-sample/)
+
+---
+
+## 📖 More Books in Our Library
+
+| Book | Get it | FREE sample |
+|---|---|---|
+| 🐞 Encyclopedia of Insects for Kids — 40 amazing insects | [Gumroad](https://zasajid0.gumroad.com/l/encyclopedia-of-insects-for-kids) | [Flipbook](https://zasajid2026-source.github.io/insect-encyclopedia-sample/) |
+| 🦜 Encyclopedia of Amazon Birds for Kids — 36 amazing birds | [Gumroad](https://zasajid0.gumroad.com/l/imjqkr) | [Flipbook](https://zasajid2026-source.github.io/birds-encyclopedia-sample/) |
+| 🐰 English Reader Level 1 — 9 classics with listen-along QR audio | [Gumroad](https://zasajid0.gumroad.com/l/acopml) | [Flipbook](https://zasajid2026-source.github.io/english-reader-sample/) |
+| 🎄 Christmas Activity Book — 60 pages of fun | [Gumroad](https://zasajid0.gumroad.com/l/omnwrg) | [Flipbook](https://zasajid2026-source.github.io/christmas-activity-sample/) |
+
+---
+
+*Every book is made for classroom and home libraries — and every book has a FREE sample flipbook, so you can look inside before you choose. Happy reading!*
+
+<sub>Prepared by: Zulfiqar Ali Sajid</sub>
