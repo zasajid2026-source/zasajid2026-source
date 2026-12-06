@@ -39,16 +39,33 @@
 ▶️ [Watch the Short](https://youtube.com/shorts/TZ3kz13tZ9I)
 📖 [Get the book](https://zasajid0.gumroad.com/l/pljjp) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/pirates-sample/)
 
----
+### 🐞 Encyclopedia of Insects for Kids — 40 amazing insects
 
-## 📖 More Books in Our Library
+<a href="https://youtube.com/shorts/Ip5-nG61llg"><img src="https://img.youtube.com/vi/Ip5-nG61llg/hqdefault.jpg" width="420" alt="Insects Short"></a>
 
-| Book | Get it | FREE sample |
-|---|---|---|
-| 🐞 Encyclopedia of Insects for Kids — 40 amazing insects | [Gumroad](https://zasajid0.gumroad.com/l/encyclopedia-of-insects-for-kids) | [Flipbook](https://zasajid2026-source.github.io/insect-encyclopedia-sample/) |
-| 🦜 Encyclopedia of Amazon Birds for Kids — 36 amazing birds | [Gumroad](https://zasajid0.gumroad.com/l/imjqkr) | [Flipbook](https://zasajid2026-source.github.io/birds-encyclopedia-sample/) |
-| 🐰 English Reader Level 1 — 9 classics with listen-along QR audio | [Gumroad](https://zasajid0.gumroad.com/l/acopml) | [Flipbook](https://zasajid2026-source.github.io/english-reader-sample/) |
-| 🎄 Christmas Activity Book — 60 pages of fun | [Gumroad](https://zasajid0.gumroad.com/l/omnwrg) | [Flipbook](https://zasajid2026-source.github.io/christmas-activity-sample/) |
+▶️ [Watch the Short](https://youtube.com/shorts/Ip5-nG61llg)
+📖 [Get the book](https://zasajid0.gumroad.com/l/encyclopedia-of-insects-for-kids) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/insect-encyclopedia-sample/)
+
+### 🦜 Encyclopedia of Amazon Birds for Kids — 36 amazing birds
+
+<a href="https://youtube.com/shorts/iNJLKgDyz2g"><img src="https://img.youtube.com/vi/iNJLKgDyz2g/hqdefault.jpg" width="420" alt="Amazon Birds Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/iNJLKgDyz2g)
+📖 [Get the book](https://zasajid0.gumroad.com/l/imjqkr) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/birds-encyclopedia-sample/)
+
+### 🐰 English Reader Level 1 — 9 classics with listen-along QR audio
+
+<a href="https://youtube.com/shorts/4eo_cYEjcnU"><img src="https://img.youtube.com/vi/4eo_cYEjcnU/hqdefault.jpg" width="420" alt="English Reader Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/4eo_cYEjcnU)
+📖 [Get the book](https://zasajid0.gumroad.com/l/acopml) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/english-reader-sample/)
+
+### 🎄 Christmas Activity Book — 60 pages of coloring, mazes & games
+
+<a href="https://youtube.com/shorts/Gm04YvE7qSg"><img src="https://img.youtube.com/vi/Gm04YvE7qSg/hqdefault.jpg" width="420" alt="Christmas Activity Short"></a>
+
+▶️ [Watch the Short](https://youtube.com/shorts/Gm04YvE7qSg)
+📖 [Get the book](https://zasajid0.gumroad.com/l/omnwrg) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/christmas-activity-sample/)
 
 ---
 
