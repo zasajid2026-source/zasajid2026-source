@@ -11,6 +11,12 @@
 
 *Tap any picture to watch the video on YouTube.*
 
+### 🎬 Start Here — Tour Our Library! (all 8 books in one Short)
+
+<a href="https://youtube.com/shorts/tDKhhMmcu4s"><img src="https://img.youtube.com/vi/tDKhhMmcu4s/hqdefault.jpg" width="420" alt="Tour Our Library — channel intro Short"></a>
+
+▶️ [Watch the channel intro Short](https://youtube.com/shorts/tDKhhMmcu4s)
+
 ### 🌊 Encyclopedia of Amazing Ocean Life — 1000 ocean animals
 
 <a href="https://www.youtube.com/watch?v=p0lWNA901Ks"><img src="https://img.youtube.com/vi/p0lWNA901Ks/hqdefault.jpg" width="420" alt="Ocean Life flip-through video"></a>
