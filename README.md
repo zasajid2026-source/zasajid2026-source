@@ -2,7 +2,7 @@
 
 ### Beautiful picture books & encyclopedias for curious kids — watch every book flip open before you buy!
 
-🛒 **Our store:** [zasajid0.gumroad.com](https://zasajid0.gumroad.com)
+🛍️ **Our store:** [zasajid0.gumroad.com](https://zasajid0.gumroad.com)
 ▶️ **Our YouTube channel:** [@ZASKidsBooks](https://www.youtube.com/@ZASKidsBooks)
 
 ---
@@ -11,7 +11,7 @@
 
 *Tap any picture to watch the video on YouTube.*
 
-### 🎬 Start Here — Tour Our Library! (all 8 books in one Short)
+### 🚀 Start Here — Tour Our Library! (all 8 books in one Short)
 
 <a href="https://youtube.com/shorts/tDKhhMmcu4s"><img src="https://img.youtube.com/vi/tDKhhMmcu4s/hqdefault.jpg" width="420" alt="Tour Our Library — channel intro Short"></a>
 
@@ -72,6 +72,12 @@
 
 ▶️ [Watch the Short](https://youtube.com/shorts/Gm04YvE7qSg)
 📖 [Get the book](https://zasajid0.gumroad.com/l/omnwrg) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/christmas-activity-sample/)
+
+### 🎅 Santa Claus in the Kingdom of Dinosaurs — 200-page kids' Christmas picture book
+
+<a href="https://zasajid2026-source.github.io/santa-dinosaurs-sample/"><img src="https://raw.githubusercontent.com/zasajid2026-source/santa-dinosaurs-sample/main/page-01.jpg" width="420" alt="Santa Claus in the Kingdom of Dinosaurs — book cover"></a>
+
+📖 [Get the book](https://zasajid0.gumroad.com/l/ldxsjz) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/santa-dinosaurs-sample/)
 
 ---
 
