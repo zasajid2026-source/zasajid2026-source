@@ -64,6 +64,8 @@
 
 <a href="https://zasajid2026-source.github.io/dinosaurs-sample/"><img src="https://zasajid2026-source.github.io/dinosaurs-sample/page-01.jpg" width="420" alt="A Picture Book of Dinosaurs and Other Extinct Animals — free sample flipbook"></a>
 
+
+▶[Watch the Short](https://youtube.com/shorts/MWQVebABEjE)
 📖 [Get the book](https://zasajid0.gumroad.com/l/czserk) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/dinosaurs-sample/)
 
 ### 🐰 English Reader Level 1 — 9 classics with listen-along QR audio
