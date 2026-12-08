@@ -77,6 +77,7 @@
 
 <a href="https://zasajid2026-source.github.io/santa-dinosaurs-sample/"><img src="https://raw.githubusercontent.com/zasajid2026-source/santa-dinosaurs-sample/main/page-01.jpg" width="420" alt="Santa Claus in the Kingdom of Dinosaurs — book cover"></a>
 
+▶ [Watch the Short](https://youtube.com/shorts/Ur14_oGwCe8)
 📖 [Get the book](https://zasajid0.gumroad.com/l/ldxsjz) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/santa-dinosaurs-sample/)
 
 ---
