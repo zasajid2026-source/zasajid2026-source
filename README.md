@@ -59,6 +59,13 @@
 ▶️ [Watch the Short](https://youtube.com/shorts/iNJLKgDyz2g)
 📖 [Get the book](https://zasajid0.gumroad.com/l/imjqkr) · 📚 [FREE sample flipbook](https://zasajid2026-source.github.io/birds-encyclopedia-sample/)
 
+
+### 🦖 A Picture Book of Dinosaurs and Other Extinct Animals — 126-page kids' picture book (ages 5–9)
+
+<a href="https://zasajid2026-source.github.io/dinosaurs-sample/"><img src="https://zasajid2026-source.github.io/dinosaurs-sample/page-01.jpg" width="420" alt="A Picture Book of Dinosaurs and Other Extinct Animals — free sample flipbook"></a>
+
+📖 [Get the book](https://zasajid0.gumroad.com/l/czserk) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/dinosaurs-sample/)
+
 ### 🐰 English Reader Level 1 — 9 classics with listen-along QR audio
 
 <a href="https://youtube.com/shorts/4eo_cYEjcnU"><img src="https://img.youtube.com/vi/4eo_cYEjcnU/hqdefault.jpg" width="420" alt="English Reader Short"></a>
