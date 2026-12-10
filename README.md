@@ -12,7 +12,7 @@
 
 *Tap any picture to watch the video on YouTube.*
 
-### 🚀 Start Here — Tour Our Library! (all 8 books in one Short)
+### 🚀 Start Here — Tour Our Library! (our books in one Short)
 
 <a href="https://youtube.com/shorts/tDKhhMmcu4s"><img src="https://img.youtube.com/vi/tDKhhMmcu4s/hqdefault.jpg" width="420" alt="Tour Our Library — channel intro Short"></a>
 
@@ -105,7 +105,17 @@
 
 100 amazing true animal stories with real photos and illustrations, every fact source-checked — for ages 5–10 · $14.99
 
+▶️ [Watch the Short](https://youtube.com/shorts/j3HihIVUqMA)
+
 📖 [Get the book](https://zasajid0.gumroad.com/l/yvgiass) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/animal-facts-sample/)
+
+### 🐾 100 Animal Facts That Sound Fake — But Are 100% Real! VOLUME 2 — 100 brand-new true animal stories (ages 5–10)
+
+<a href="https://zasajid2026-source.github.io/animal-facts-vol2-sample/"><img src="https://zasajid2026-source.github.io/animal-facts-vol2-sample/page-00.jpg" width="420" alt="100 Animal Facts Volume 2 — book cover"></a>
+
+100 brand-new amazing true animal stories, each a double-page spread with a real photo and watercolour scene, every fact source-checked — for ages 5–10 · $19.99
+
+📖 [Get the book](https://zasajid0.gumroad.com/l/lelajj) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/animal-facts-vol2-sample/)
 
 ---
 
