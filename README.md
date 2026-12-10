@@ -122,3 +122,26 @@
 *Every book is made for classroom and home libraries — and every book has a FREE sample flipbook, so you can look inside before you choose. Happy reading!*
 
 <sub>Prepared by: Zulfiqar Ali Sajid</sub>
+### 🎅 Santa's Secret Maths Tricks — 100 mental-maths tricks, each with its own worksheet (ages 5-10)
+<a href="https://youtube.com/shorts/anr-ONJhiSM"><img src="https://img.youtube.com/vi/anr-ONJhiSM/hqdefault.jpg" width="420" alt="Santa's Secret Maths Tricks — watch the Short"></a>
+
+Santa teaches 100 mental-maths tricks — each with its own worksheet — for ages 5-10 · $19.99
+
+▶️ [Watch the Short](https://youtube.com/shorts/anr-ONJhiSM)
+
+📖 [Get the book](https://zasajid0.gumroad.com/l/iwlagk) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/santa-maths-sample/)
+
+### 🎅 Grammar with Santa Claus — 36 topics, worksheets & a quiz after every lesson (ages 5-10)
+<a href="https://youtube.com/shorts/E0pZatz3QoM"><img src="https://img.youtube.com/vi/E0pZatz3QoM/hqdefault.jpg" width="420" alt="Grammar with Santa Claus — watch the Short"></a>
+
+Santa teaches grammar — 36 topics, worksheets, quiz after every lesson, gift badge to color — for ages 5-10 · $19.99
+
+▶️ [Watch the Short](https://youtube.com/shorts/E0pZatz3QoM)
+
+📖 [Get the book](https://zasajid0.gumroad.com/l/rsbzb) · 📚 [FREE sample flipbook — LOOK INSIDE](https://zasajid2026-source.github.io/santa-grammar-sample/)
+
+### 🎄 Santa Christmas Bundle — Maths + Grammar together, 50% OFF (ages 5-10)
+Both Santa books in one Christmas bundle — 100 mental-maths tricks plus 36 grammar topics, worksheets and quizzes — for ages 5-10 · $34.99
+
+📖 [Get the Christmas Bundle](https://zasajid0.gumroad.com/l/zwaahp)
+
